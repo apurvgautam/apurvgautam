@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**apurvgautam/apurvgautam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Apurv Gautam 👋
 
-Here are some ideas to get you started:
+### Backend Engineering Lead | Python | AI Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building scalable backend systems,
+AI-powered applications and open-source developer tools.
+
+## Technical Expertise
+
+- **Backend:** Python, FastAPI, Tornado, Falcon
+- **AI:** LLMs, LangGraph, AI Agents
+- **Databases:** PostgreSQL, MongoDB, Elasticsearch, Redis
+- **Infrastructure:** Docker, DigitalOcean
+- **Architecture:** REST APIs, Distributed Systems, Async Processing
+
+## Interests
+
+- Open-source developer tools
+- AI-powered applications
+- Backend performance and scalability
+- Intelligent workflow automation
+
+## Let's Connect
+
+- Open to international engineering opportunities
+- Open to open-source collaborations
